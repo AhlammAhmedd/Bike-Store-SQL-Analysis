@@ -36,19 +36,6 @@ This project answers 27 business questions, including:
 - `TOP`, `DISTINCT`, `UNION`
 - String functions & `LIKE` pattern matching
 
-## 📁 Files
-- `bike_store_business_questions.sql` — all 27 queries with question comments
-- `bike_store_sales_analysis.pdf` — original write-up of the queries (reference)
-
-## 🚀 How to Use
-1. Set up the BikeStore sample database in SQL Server (or any SQL Server-compatible engine).
-2. Open `bike_store_business_questions.sql` in SQL Server Management Studio (SSMS) or Azure Data Studio.
-3. Run each query individually — each is preceded by a comment describing the business question it answers.
-
-## 👩‍💻 Author
-**Ahlam Ahmed**
-Data Analyst | Transitioning into Data Engineering
-🔗 [LinkedIn](https://www.linkedin.com/in/ahlam-ahmed-)
 
 ---
 *Part of my data analytics portfolio, focused on translating business questions into SQL logic.*
